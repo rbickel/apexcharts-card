@@ -1,3 +1,10 @@
+> [!CAUTION]
+> ## ⚠️ This project is archived and no longer maintained
+>
+> ApexCharts.js, the charting library this card is built on, changed its licence. [The ApexCharts licence](https://apexcharts.com/license/) now requires a paid **OEM / Redistribution licence** to ship ApexCharts inside a product that is distributed to others, or inside a tool where users build and configure their own charts. That is exactly what this card does.
+>
+> This is a free, community-driven project and buying an OEM licence for it isn't an option, so the repository has been archived. Existing releases stay available, but there will be no new features, bug fixes or support.
+
 [![License](https://img.shields.io/github/license/RomRider/apexcharts-card.svg)](LICENSE)
 [![HACS Supported](https://img.shields.io/badge/HACS-Supported-green.svg)](https://github.com/custom-components/hacs)
 ![Downloads](https://img.shields.io/github/downloads/RomRider/apexcharts-card/total)
@@ -89,7 +96,7 @@ This card is available in [HACS](https://hacs.xyz/) (Home Assistant Community St
 2. Grab `apexcharts-card.js`:
 
 ```
-$ wget https://github.com/RomRider/apexcharts-card/releases/download/v2.2.3/apexcharts-card.js
+$ wget https://github.com/RomRider/apexcharts-card/releases/download/v2.2.4/apexcharts-card.js
 ```
 
 3. Add the resource reference as described below.
@@ -100,7 +107,7 @@ If you configure Lovelace via YAML, add a reference to `apexcharts-card.js` insi
 
 ```yaml
 resources:
-  - url: /local/apexcharts-card.js?v=2.2.3
+  - url: /local/apexcharts-card.js?v=2.2.4
     type: module
 ```
 
