@@ -5,6 +5,11 @@ module.exports = {
       '@semantic-release/commit-analyzer',
       {
         preset: 'conventionalcommits',
+        releaseRules: [
+          { breaking: true, release: 'major' },
+          { type: 'feat', release: 'minor' },
+          { release: 'patch' },
+        ],
       },
     ],
     [
@@ -26,6 +31,7 @@ module.exports = {
     [
       '@semantic-release/npm',
       {
+        // The postversion script builds the bundle with the new release version.
         npmPublish: false,
       },
     ],
@@ -44,10 +50,12 @@ module.exports = {
     [
       '@semantic-release/github',
       {
-        assets: 'dist/*.js',
+        assets: 'dist/apexcharts-card.js',
+        successCommentCondition: false,
+        failCommentCondition: false,
       },
     ],
   ],
   preset: 'conventionalcommits',
-  branches: [{ name: 'master' }, { name: 'dev', prerelease: true }],
+  branches: [{ name: 'main' }, { name: 'master' }, { name: 'dev', prerelease: true }],
 };

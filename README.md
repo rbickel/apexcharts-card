@@ -83,9 +83,15 @@ However, some things might be broken :grin:
 This card is available in [HACS](https://hacs.xyz/) (Home Assistant Community Store).
 <small>_HACS is a third-party community store and is not included in Home Assistant out of the box._</small>
 
+To install this fork, add `https://github.com/rbickel/apexcharts-card` in HACS under **Custom repositories**, selecting **Dashboard** (called **Lovelace** in older HACS versions). Then download ApexCharts Card and reload your browser. Remove the upstream card first if it is already installed; both use the same card name and resource path.
+
+HACS installs `apexcharts-card.js` directly from the selected GitHub release. The resource URL is `/hacsfiles/apexcharts-card/apexcharts-card.js` with type **JavaScript Module**; HACS normally adds it automatically.
+
+Pull requests targeting `main` or `master` are compiled by CI without publishing a release. After a merge (or direct push) to either branch, the Release workflow automatically versions, builds and publishes the bundle as a GitHub release asset using the built-in `GITHUB_TOKEN`; no npm token is needed. Breaking changes produce a major release, `feat:` commits a minor release, and other commits a patch release. Release tags determine the next version; the first release without a prior stable release tag is `v1.0.0`. Maintainers can also run the Release workflow manually on either branch.
+
 ### Manual install
 
-1. Download and copy `apexcharts-card.js` from the [latest release](https://github.com/RomRider/apexcharts-card/releases/latest) into your `config/www` directory.
+1. Download and copy `apexcharts-card.js` from the [latest release](https://github.com/rbickel/apexcharts-card/releases/latest) into your `config/www` directory.
 
 2. Add the resource reference as described below.
 
@@ -96,7 +102,7 @@ This card is available in [HACS](https://hacs.xyz/) (Home Assistant Community St
 2. Grab `apexcharts-card.js`:
 
 ```
-$ wget https://github.com/RomRider/apexcharts-card/releases/download/v2.2.4/apexcharts-card.js
+$ wget https://github.com/rbickel/apexcharts-card/releases/download/v2.2.4/apexcharts-card.js
 ```
 
 3. Add the resource reference as described below.
